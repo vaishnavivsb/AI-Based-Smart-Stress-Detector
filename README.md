@@ -46,7 +46,6 @@ No build tools, no npm install, no bundler — everything loads natively via <sc
 └── services/
     └── geminiService.js      # Gemini API wrapper
 
-
 🚀 Getting Started
 
 1. Clone the repo
@@ -69,26 +68,4 @@ Get a key from Google AI Studio.
 No install required — just serve the folder with any static server:
 
 bash# Option A: VS Code Live Server extension → right-click index.html → "Open with Live Server"
-
-# Option B: Python
-python -m http.server 5500
-
-# Option C: Node (via npx)
-npx serve .
-
-Then open the printed local URL in your browser.
-
-
-💡 Because everything loads as native ES modules, you generally can't just double-click index.html and open it as a file:// URL — most browsers block ES module imports from the local filesystem for security reasons. Use one of the local server options above.
-
-
-
-
-🧩 How It Works
-
-
-Calibration — as you type into the monitor, the app records keystroke timestamps and computes your baseline typing speed (WPM) and pause consistency over your first ~25 keystrokes.
-Detection — after calibration, each new batch of keystrokes is compared against your baseline. Large deviations in speed and/or pause variability push the stress score up; steady, consistent typing keeps it low.
-Response — the UI reacts live: the indicator and trend chart update immediately, and if your score crosses into the "High" range, the app offers an AI chat companion or a relaxation panel.
-
 
