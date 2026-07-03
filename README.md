@@ -20,31 +20,11 @@ Guided relaxation panel — breathing exercise animation and relaxing music link
 Zero build step — runs directly in the browser via ES modules and an import map, no bundler required
 
 
-
 🛠️ Tech Stack
 
 TechnologyPurposeReact 19UI components and state managementRechartsStress trend chart@google/genaiGemini API integration for the AI companionTailwind CSS (CDN)Stylingesm.shCDN delivery of ES modules straight to the browser
 
 No build tools, no npm install, no bundler — everything loads natively via <script type="module"> and an import map.
-
-
-📁 Project Structure
-
-.
-├── index.html              # Entry point, loads Tailwind + import map
-├── index.js                # Bootstraps React into #root
-├── App.js                  # Top-level state and layout
-├── constants.js             # Shared colors, icons, AI system prompt
-├── types.js                 # Shared constants (StressLevel) + JSDoc types
-├── components/
-│   ├── Login.js              # Simple name/email entry screen
-│   ├── TypingMonitor.js      # Keystroke tracking + stress analysis engine
-│   ├── StressIndicator.js    # Current score/level display
-│   ├── StressDashboard.js    # Trend chart + stats
-│   ├── ChatArea.js           # AI companion chat interface
-│   └── RelaxationPanel.js    # Breathing exercise + music links
-└── services/
-    └── geminiService.js      # Gemini API wrapper
 
 🚀 Getting Started
 
